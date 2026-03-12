@@ -1,24 +1,10 @@
-/# This JOURNAL.md file gets automatically updated by the journal-logger agent after every interaction with CoPilot. It serves as a comprehensive log of all prompts, responses, changes made, and reflections during the development process. Each entry is formatted consistently for easy reading and is listed in reverse chronological order, with the most recent interactions at the top.
-
 **New Interaction**
-**Date**: 03-04-2026  [Time Unknown]
-**User**: victor.oganwo@epita.fr
-**Prompt**: Read the ai4se.instructions.md file and follow its directive. Activate the journal agent in journal-logger.agent.md
+**Date**: 12-03-2026
+**User**: nidhish-srinivasan.krishnassamy@epita.fr
+**Prompt**: Reviewed the repository instructions, verified the Fibonacci implementation in main.py, and clarified the final tasks required for submission.
 **CoPilot Mode**: Agent
 **CoPilot Model**: Raptor mini (Preview)
-**Changes Made**: Read instructions and updated journal-logger.agent.md to set user email. Added initial entry to JOURNAL.md.
-**Reasons for Changes**: To comply with repository instructions and start logging interactions.
-**Context**: First activation of the journal-logger agent.
-**My Observations**:
-
-**New Interaction**
-**Date**: 03-04-2026 [Time Unknown]
-**User**: victor.oganwo@epita.fr
-**Prompt**: Implement a recursive Fibonacci function in main.py
-**CoPilot Mode**: Agent
-**CoPilot Model**: Raptor mini (Preview)
-**Changes Made**: Created new `main.py` with a recursive `fib` function and demonstration code, removed empty `main,py` file.
-**Reasons for Changes**: Provided requested Fibonacci implementation.
-**Context**: File was previously nonexistent; empty placeholder file named `main,py` existed.
-**My Observations**:
-
+**Changes Made**: Confirmed the recursive Fibonacci implementation, reviewed JOURNAL.md and REPORT.md requirements, and prepared the project for final submission.
+**Reasons for Changes**: To ensure the code matches the assignment requirements and to complete the documentation expected in the lab.
+**Context**: Final review of the lab4-word-game repository before submission.
+**My Observations**: AI assistance was useful for understanding the assignment structure, but I still needed to verify what the actual deliverables were.
